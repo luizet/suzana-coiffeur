@@ -1,0 +1,6 @@
+{
+  "name": "Suzana Coiffeur Premium",
+  "description": "Landing page de luxo para salão de beleza",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
